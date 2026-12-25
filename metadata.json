@@ -1,0 +1,6 @@
+{
+  "name": "Bắt Vịt – Bạn Nào May Mắn?",
+  "description": "Trò chơi tương tác chọn ngẫu nhiên học sinh và ôn tập Tin học lớp 3.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
